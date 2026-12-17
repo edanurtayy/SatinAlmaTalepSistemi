@@ -17,6 +17,6 @@ C# ile geliştirmeyi planladığım, ERP satın alma sürecinden esinlenen masa�
 ## Ekran Tasarımları
 Yapay zeka ile hazırlanmış taslaklardır.
 
-[Talep listesi](TalepListesi.jpeg)
-[Talep formu](TalepFormu.jpeg)
-[Gelişmiş form](GelismisForm.jpeg)
+![Talep listesi](TalepListesi.jpeg)
+![Talep formu](TalepFormu.jpeg)
+![Gelişmiş form](GelismisForm.jpeg)
